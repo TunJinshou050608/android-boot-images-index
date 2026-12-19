@@ -1,6 +1,12 @@
-# Android firmware & boot images
+# Android stock firmware, boot.img and init_boot.img
 
-[FindMyROM](https://findmyrom.com/?utm_source=github&utm_medium=referral&utm_campaign=index) is a device, build and region catalogue for Android stock firmware and standalone partition images. Device pages show the packages and images currently indexed, with source choices and checksums where available.
+[FindMyROM](https://findmyrom.com/) indexes Android firmware by device, region and build. The links below open the catalogue or the online image extractor. Some pages require browser verification.
+
+## Find an original boot image
+
+1. Copy your model number and full build number from **Settings → About phone**. [Find the matching firmware](https://findmyrom.com/guides/official-roms/how-do-i-find-my-rom) and check the region. If the build differs, stop.
+2. Open **Inspect package** on that build. If you already have a direct manufacturer link to a full OTA ZIP, paste it into the [online payload.bin extractor](https://findmyrom.com/extractor).
+3. Check the image list for the partition your device instructions specify. On supported packages you can download a single image without downloading the entire ROM. If the image is missing, do not substitute another partition.
 
 ## Browse manufacturers
 
